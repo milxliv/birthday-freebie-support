@@ -5,7 +5,7 @@ permalink: /privacy
 
 # Birthday Freebie Concierge privacy policy
 
-Effective October 18, 2026
+Effective December 21, 2026
 
 Lancaster Agile Systems LLC operates Birthday Freebie Concierge ("the app"). In this policy,
 "we" and "us" mean Lancaster Agile Systems LLC. This policy explains what the app keeps, where it
@@ -24,6 +24,8 @@ The app stores the following on your iPhone:
 
 - Your birthday: the month and day, and the year if you enter it.
 - A preferred name, if you enter one.
+- The email address you use for signups, if you enter one. The app shows it during a signup so
+  that you can copy it. The app never sends it to us or to a merchant.
 - Your ZIP or postal code, country, and time zone. The app uses them to show offers near you.
 - Your plan: the offers you track, their status and deadlines, and any redemption code a
   merchant gave you.
