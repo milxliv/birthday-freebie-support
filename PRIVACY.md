@@ -5,7 +5,7 @@ permalink: /privacy
 
 # Birthday Freebie Concierge privacy policy
 
-Effective December 21, 2026
+Effective December 29, 2026
 
 Lancaster Agile Systems LLC operates Birthday Freebie Concierge ("the app"). In this policy,
 "we" and "us" mean Lancaster Agile Systems LLC. This policy explains what the app keeps, where it
@@ -86,6 +86,6 @@ https://github.com/milxliv/birthday-freebie-support/commits/main/PRIVACY.md
 ## Contact
 
 Send privacy questions and requests to
-[support@ic-lancaster.com](mailto:support@ic-lancaster.com).
+[support@lasys.io](mailto:support@lasys.io).
 
 Lancaster Agile Systems LLC
